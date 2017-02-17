@@ -1,1 +1,1 @@
-Welcome to the PrimalCore wiki!
+![Primal Core](https://nmd.so/images/primal-acsii.png)
