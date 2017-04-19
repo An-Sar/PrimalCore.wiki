@@ -1,4 +1,4 @@
-There is a wide array for configuration options available, the details described on this page merely reflect the default settings of the mod unless otherwise stated.
+_There is a wide array for configuration options available, the details described on this page merely reflect the default settings of the mod unless otherwise stated._
 
 Flint replaces vanilla wood and stone tools
 
