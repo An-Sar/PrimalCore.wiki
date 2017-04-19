@@ -1,0 +1,1 @@
+Report Issues on [Github](https://github.com/An-Sar/PrimalCore/issues), Join Us on [Discord](https://discord.gg/j9jwW4X) for a chat or to play on the [Primal Dev Server](https://minecraft.curseforge.com/projects/primalworld-technicians-survival)
