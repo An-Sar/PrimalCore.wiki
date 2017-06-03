@@ -1,11 +1,13 @@
-for the bone axe, it doesn't seem that it has been given a toolclass string such as this defined in it's class constructor: 
-this.setHarvestLevel("axe", material.getHarvestLevel());
+For custom axes, to ensure that the tool will be able to harvest logs make sure to define the toolClass string of "axe" in the class constructor: 
 
-If you oredict your lit fabric torch as "torch", it should automatically be accepted for re-lighting primal torches/lanters, etc
+    public CustomAxe(Item.ToolMaterial material)
+    {
+        this.setHarvestLevel("axe", material.getHarvestLevel());
+    }
 
-If you oredict your bone blade as "toolWorkBlade" it will automatically pick up all the workblade recipes, 
+If you oredict your lit custom torches as "torch", it should automatically be accepted for re-lighting primal torches/lanterns, etc
 
-It will need a container item defined in the item class, so that it takes damage and stays in the grid rather than being consumed:
+If you oredict custom blades or knifes that you wish function similar to work blades as "toolWorkBlade" it will automatically pick up all the recipes. The custom blade will need a container item defined in the item class, so that it takes damage and stays in the grid rather than being consumed:
 
     @Override
     public boolean hasContainerItem(ItemStack stack)
