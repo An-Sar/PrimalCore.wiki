@@ -5,9 +5,9 @@ For custom axes, to ensure that the tool will be able to harvest logs make sure 
         this.setHarvestLevel("axe", material.getHarvestLevel());
     }
 
-If you oredict custom lit torches as "torch" or "firesource" (if you want to avoid possible overlap with vanilla torch recipes), these should automatically be accepted for re-lighting primal torches, lanterns, and other blocks.
+Ore Dictionary custom lit torches as "torch" or "firesource" (if you want to avoid possible overlap with vanilla torch recipes), these should automatically be accepted for re-lighting primal torches, lanterns, and other blocks.
 
-If you oredict custom blades or knifes that you wish function similar to work blades as "toolWorkBlade" it will automatically pick up all the recipes. The custom blade will need a container item defined in the item class, so that it takes damage and stays in the grid rather than being consumed:
+Ore Dictionary custom blades or knifes that you wish function similar to work blades as "toolWorkBlade" it will automatically pick up all the recipes. The custom blade will need a container item defined in the item class, so that it takes damage and stays in the grid rather than being consumed:
 
     @Override
     public boolean hasContainerItem(ItemStack stack)
