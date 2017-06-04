@@ -19,6 +19,6 @@ If you oredict custom blades or knifes that you wish function similar to work bl
     public ItemStack getContainerItem(ItemStack stack)
     {
         ItemStack container = stack.copy();
-        container.attemptDamageItem(1, CommonUtils.random);
+        container.attemptDamageItem(1, this.itemRand);
         return container;
     }
