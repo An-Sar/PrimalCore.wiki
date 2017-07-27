@@ -1,0 +1,1 @@
+Similar to the work blades, the gallagher is both a crafting tool and a weapon.
