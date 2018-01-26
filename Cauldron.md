@@ -8,3 +8,6 @@ Item Ingredients are thrown in-world into the top of an open cauldron, they can 
 The Cauldron Ladle is an item crafted from various types of wood that when sneak-clicked on the side of the cauldron will display the current heat and status of the cauldron's contents. like wise sneak-clicking on the top will either remove a finished item, or fish randomly for ingredient items that may have been added.
 
 ![](https://i.imgur.com/OAljtb9.png)
+
+JEI Crafting GUI
+![](https://i.imgur.com/eRE7J6e.png)
