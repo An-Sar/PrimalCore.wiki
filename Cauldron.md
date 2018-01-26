@@ -9,5 +9,6 @@ The Cauldron Ladle is an item crafted from various types of wood that when sneak
 
 ![](https://i.imgur.com/OAljtb9.png)
 
-JEI Crafting
+JEI Support, Recipe Example
+
 ![](https://i.imgur.com/eRE7J6e.png)
