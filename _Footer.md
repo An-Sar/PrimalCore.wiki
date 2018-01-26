@@ -1,1 +1,4 @@
-Report Issues on [Github](https://github.com/An-Sar/PrimalCore/issues), Join Us on [Discord](https://discord.gg/j9jwW4X) for a chat or to play our custom pack on the [Primal Dev Server](https://minecraft.curseforge.com/projects/primalworld-technicians-survival)
+[Download the Mod from Curse](https://minecraft.curseforge.com/projects/primalcore) / 
+[Join Us on Discord](https://discord.gg/j9jwW4X) / 
+[Support Mod Development on Patreon](https://www.patreon.com/An_Sar) /
+[Join Official Server](https://minecraft.curseforge.com/projects/primalworld-technicians-survival)
