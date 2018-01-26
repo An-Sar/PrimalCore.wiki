@@ -1,1 +1,1 @@
-Similar to the work blades, the gallagher is both a crafting tool and a weapon.
+Similar to the work blades, the gallagher is both a crafting tool and a weapon. It excels at harvesting melons, pumpkins and the like.
