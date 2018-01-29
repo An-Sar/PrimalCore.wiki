@@ -2,4 +2,4 @@ Crafted from the Equisetum Cineris cilium, these blocks inherit the passive effe
 
 The direction is determined by the block's facing when it is being placed.
 
-The blocks beneath can confer speed modifiers speeding up or slowing down the movement.
+Blocks placed beneath can confer speed modifiers speeding up or slowing down the movement.
