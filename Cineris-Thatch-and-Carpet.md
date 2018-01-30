@@ -1,4 +1,4 @@
-Crafted from the Equisetum Cineris cilium, these blocks inherit the passive effect of moving items and entities.
+Crafted from the [Equisetum Cineris cilium](https://github.com/An-Sar/PrimalCore/wiki/Equisetum-Cineris-Cilium), these blocks inherit the passive effect of moving items and entities.
 
 The direction is determined by the block's facing when it is being placed.
 
