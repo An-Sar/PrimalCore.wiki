@@ -1,4 +1,4 @@
-Fish Traps are craft-able from a variety of wood types, once in hand simply place the trap in water, making sure the face is exposed to at least a few blocks of water.
+Fish Traps are craft-able from a variety of wood types, once in hand simply place the trap int at least one block deep water, making sure the face is exposed to at least a few blocks of water.
 
 Once placed the trap is idle until set with bait, which can be added by clicking the trap with the bait item in hand. A full stack can be added, but at this point it must be done one at a time.
 
