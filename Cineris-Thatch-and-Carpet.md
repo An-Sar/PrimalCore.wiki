@@ -2,4 +2,4 @@ Crafted from the Equisetum Cineris cilium, these blocks inherit the passive effe
 
 The direction is determined by the block's facing when it is being placed.
 
-Blocks placed beneath can confer speed modifiers speeding up or slowing down the movement.
+Blocks placed beneath can confer speed modifiers speeding up or slowing down the movement. The various speeds can be controlled through the config CINERIS_CARPET_SPEED_MODIFIERS, the second value is the unmodified speed.
