@@ -1,4 +1,4 @@
-Charcoal Production, Bark, Stripped Logs, Split Logs, and Log Stacks
+_**Charcoal Production, Bark, Stripped Logs, Split Logs, and Log Stacks**_
 
 To get started sneak-clock with a [Work Blade](https://github.com/An-Sar/PrimalCore/wiki/Work-Blades) to strip the bark from a log in-world. Currently the log must be vertically oriented, this is a design limitation meant to save block IDs.
 
