@@ -9,7 +9,7 @@ Stripping the log will change the block to a Stripped Log and drop bark items in
 Log Stacks can be lit on fire with a fire bow, flint and steel, or similar item.
 ![](https://i.imgur.com/JIRRGro.png)
 
-If left to burn exposed to air they will produce ash.
+If left burning while exposed to air the stack turn into ash.
 ![](https://i.imgur.com/Sbolu31.png)
 
 To produce charcoal burry the stacks with normal dirt. You can lite each stack directly or allow the fire to spread from a single lit stack.
