@@ -1,0 +1,16 @@
+Charcoal Production and Log Stacks
+
+To get started sneak-clock with a [Work Blade](https://github.com/An-Sar/PrimalCore/wiki/Work-Blades) to strip the bark from a log in-world. Currently the log must be vertically oriented, this is a design limitation meant to save block IDs.
+
+Stripping the log will change the block to a Stripped Log and drop bark items in world near the player. Next use an axe to chop the Stripped Log into Split Log items. Finally the Split Logs are used to craft Log Stacks.
+
+![](https://i.imgur.com/ZRDiUWo.png)
+
+Log Stacks can be lit on fire with a fire bow, flint and steel, or similar item.
+![](https://i.imgur.com/Sbolu31.png)
+
+If left to burn exposed to air they will produce ash.
+![](https://i.imgur.com/JIRRGro.png)
+
+To produce charcoal burry the stacks with normal dirt. You can lite each stack directly or allow the fire to spread from a single lit stack.
+![](https://i.imgur.com/saiklo9.png)
