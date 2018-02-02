@@ -2,6 +2,6 @@ This plant can be found growing in the wild, once harvested the seeds can be eas
 
 The ripe cobs can be directly harvested by right clicking on the plant, in turn they can be eaten raw, cooked, or harvested for seeds. The seeds can be replanted or ground into flour for making Corn Bread.
 
-![](https://i.imgur.com/6CBr0xz.png)
+![](https://i.imgur.com/pnju71K.png)
 
-![](https://i.imgur.com/WKzKbC5.png)
+![](https://i.imgur.com/6CBr0xz.png)
