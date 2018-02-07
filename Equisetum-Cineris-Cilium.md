@@ -1,4 +1,6 @@
-Native to the nether, Cineris is found in abundance growing on almost any surface. 
+Native to the nether, Cineris is found in abundance growing on almost any surface. It will leave roots behind when harvested or consumed by the [Ovis Atre](https://github.com/An-Sar/PrimalCore/wiki/Ovis-Atre), which will re-grow over time.
+
+Take great care moving Cineris outside it's native dimension. 
 
 Related Configs:
   ENABLE_CINERIS_GRASS, enable or disable worldgen entirely
