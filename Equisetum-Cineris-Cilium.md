@@ -2,7 +2,7 @@ Native to the nether, and widely regarded as a variety of grass, Cineris cilium 
 
 The matured cilium naturally tries to expel foreign entities and unwanted objects, pushing slowly in a unified direction. Take care as a few daring but unaware adventurers have found their fate at the bottom of a cliff while attempting to enable cave mapping.
 
-Cineris cilium is accompanied by blooming stalks that producing a visible flame, both of these growths are the primary source of nether fiber, a key component of early game survival. The harvested cilium can also be crafted into products such as the [Cineris Thatch or Carpet](https://github.com/An-Sar/PrimalCore/wiki/Cineris-Thatch-and-Carpet)
+Cineris cilium is accompanied by blooming stalks that produce a burning ember and a visible flame, both of these growths are the primary source of nether fiber, a key component of early game survival. The harvested cilium can also be crafted into products such as the [Cineris Thatch or Carpet](https://github.com/An-Sar/PrimalCore/wiki/Cineris-Thatch-and-Carpet)
 
 _Take great care moving Cineris outside it's native dimension. There are safe farming practices for the budding horticulturist._
 
