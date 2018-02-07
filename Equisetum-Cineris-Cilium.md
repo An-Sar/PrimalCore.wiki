@@ -9,3 +9,5 @@ Related Configs:
  * **CINERIS_GRASS_AMOUNT** _control the amount of cineris produced during worldgen_
  * **DROPS_CINERIS_SEEDS** _chance of dropping seeds from Equisetum Cineris grass_
  * **DROP_NETHER_FIBERS** _chance of dropping nether fibers from Equisetum Cineris grass_
+ * **PERENNIAL_PLANTS_ROOT** _enable or disable plants that leave roots behind_
+ * **INVASIVE_PLANTS_SPREAD** _enable or disable spreading in foreign dimensions_
