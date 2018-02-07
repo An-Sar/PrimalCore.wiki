@@ -1,4 +1,4 @@
-Native to the nether, and widely regarding as a variety of grass, Cineris Cilium is found in abundance growing on almost any surface. It will leave roots behind when harvested or consumed by the [Ovis Atre](https://github.com/An-Sar/PrimalCore/wiki/Ovis-Atre), which will re-grow over time. 
+Native to the nether, and widely regarded as a variety of grass, Cineris Cilium is found in abundance growing on almost any surface. It will leave roots behind when harvested or consumed by the [Ovis Atre](https://github.com/An-Sar/PrimalCore/wiki/Ovis-Atre), which will re-grow over time. 
 
 The cilium naturally tries to expel foreign entities and unwanted objects, pushing slowly in a unified direction. Take care as a few daring but unaware adventurers have found their fate at the bottom of a cliff while attempting to enable cave mapping.
 
