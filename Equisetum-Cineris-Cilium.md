@@ -1,6 +1,6 @@
 Native to the nether, Cineris is found in abundance growing on almost any surface. It will leave roots behind when harvested or consumed by the [Ovis Atre](https://github.com/An-Sar/PrimalCore/wiki/Ovis-Atre), which will re-grow over time.
 
-Take great care moving Cineris outside it's native dimension. There are safe farming practices for the budding horticulturist.
+_Take great care moving Cineris outside it's native dimension. There are safe farming practices for the budding horticulturist._
 
 ![](https://i.imgur.com/9nEZyny.png)
 
