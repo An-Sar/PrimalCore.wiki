@@ -11,4 +11,4 @@ Related Configs:
  * **DROP_NETHER_FIBERS** _chance of dropping nether fibers from Equisetum Cineris grass_
  * **PERENNIAL_PLANTS_ROOT** _enable or disable plants that leave roots behind_
  * **INVASIVE_PLANTS_SPREAD** _enable or disable spreading in foreign dimensions_
-   * _there are in-game mechanics for safely farming many of the invasive plant types_
+   * _Take Note, there are in-game mechanics for safely farming many of the invasive plant types_
