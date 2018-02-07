@@ -12,3 +12,12 @@ The Cauldron Ladle is an item crafted from various types of wood that when sneak
 JEI Support, Recipe Example
 
 ![](https://i.imgur.com/eRE7J6e.png)
+
+Related Configs:
+ * **CAULDRON_TICK_RATE** _NOT CURRENTLY USED_
+ * **CAULDRON_HEAT_UP** _Amount that cauldron heat is incremented on each update with a valid heat source_
+ * **CAULDRON_COOL_DOWN** _Amount that cauldron heat is decreased on each update without a valid heat source_
+ * **CAULDRON_SLAG_CHANCE** _Chance of items left in a cauldron turning into Cauldron Slag_
+ * **CAULDRON_SMOKE_CHANCE** _Chance of a cauldron producing smoke when a recipe completes_
+ * **CAULDRON_RECIPE_MODIFIER** _Modifier that gets added to the base cook chance for all cauldron recipes_
+ * **CAULDRON_ACCEPT_ANY_ITEM** _Cauldrons will accept any item as opposed to only items that are contained in a recipe_
