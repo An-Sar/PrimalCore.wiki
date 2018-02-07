@@ -1,4 +1,6 @@
-Native to the nether, Cineris is found in abundance growing on almost any surface. It will leave roots behind when harvested or consumed by the [Ovis Atre](https://github.com/An-Sar/PrimalCore/wiki/Ovis-Atre), which will re-grow over time.
+Native to the nether, Cineris is found in abundance growing on almost any surface. It will leave roots behind when harvested or consumed by the [Ovis Atre](https://github.com/An-Sar/PrimalCore/wiki/Ovis-Atre), which will re-grow over time. The cilium naturally tries to expel foreign entities and unwanted objects, pushing slowly in a unified direction. Take care as a few daring but unaware adventurers have found their fate at the bottom of a cliff while attempting to enable cave mapping.
+
+Cineris cilium is accompanied by blooming stalks that producing a visible flame, both of these growths are the primary source of nether fiber, a key component of early game survival. The harvested cilium can also be crafted into products such as the [Cineris Thatch or Carpet](https://github.com/An-Sar/PrimalCore/wiki/Cineris-Thatch-and-Carpet)
 
 _Take great care moving Cineris outside it's native dimension. There are safe farming practices for the budding horticulturist._
 
