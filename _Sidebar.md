@@ -15,4 +15,4 @@
   * Strangle Weed
   * Equisetum Inanis
   * [Cineris Cilium](https://github.com/An-Sar/PrimalCore/wiki/Equisetum-Cineris-Cilium)
-  * Corphyry Pachyptila
+  * [Corphyry Pachyptila](https://github.com/An-Sar/PrimalCore/wiki/Corphyry-Pachyptila)
