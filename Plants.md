@@ -1,9 +1,14 @@
 Primal adds numbers new plants, all varied and given to their own uses.
 
-[Corn](https://github.com/An-Sar/PrimalCore/wiki/Corn)
-
-Valus Omniferum
-
-[Daucus Murn](https://github.com/An-Sar/PrimalCore/wiki/Daucus-Murn)
-
-[Equisetum Cineris (Nether Grass)](https://github.com/An-Sar/PrimalCore/wiki/Equisetum-Cineris-(Nether-Grass))
+  * [Rushes](https://github.com/An-Sar/PrimalCore/wiki/Rushes)
+  * [Corn](https://github.com/An-Sar/PrimalCore/wiki/Corn)
+  * [Valus Omniferum](https://github.com/An-Sar/PrimalCore/wiki/Valus-Omniferum)
+  * [Daucus Murn](https://github.com/An-Sar/PrimalCore/wiki/Daucus-Murn)
+  * Devils' Tongue
+  * Sinuous Weed
+  * Cuscuta Infernum
+  * Old Mans' Beard
+  * Strangle Weed
+  * Equisetum Inanis
+  * [Cineris Cilium](https://github.com/An-Sar/PrimalCore/wiki/Equisetum-Cineris-Cilium)
+  * Corphyry Pachyptila
