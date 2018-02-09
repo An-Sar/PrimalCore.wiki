@@ -1,4 +1,4 @@
-Primal adds numbers new plants, all varied and given to their own uses.
+Primal adds numbers new plants, all varied and given to their own uses. The majority are documented here.
 
   * [Rushes](https://github.com/An-Sar/PrimalCore/wiki/Rushes)
   * [Corn](https://github.com/An-Sar/PrimalCore/wiki/Corn)
@@ -11,4 +11,4 @@ Primal adds numbers new plants, all varied and given to their own uses.
   * Strangle Weed
   * Equisetum Inanis
   * [Cineris Cilium](https://github.com/An-Sar/PrimalCore/wiki/Equisetum-Cineris-Cilium)
-  * Corphyry Pachyptila
+  * [Corphyry Pachyptila](https://github.com/An-Sar/PrimalCore/wiki/Corphyry-Pachyptila)
