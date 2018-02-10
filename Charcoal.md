@@ -15,6 +15,9 @@ If left burning while exposed to air the stack turn into ash.
 To produce charcoal burry the stacks with normal dirt. You can lite each stack directly or allow the fire to spread from a single lit stack. Once smoke particles have appeared to stop it should be safe to uncover the stacks and check on the resulting charcoal. Generally it is safe to uncover and quickly recover burning stacks in the event you have uncovered before the process has finished.
 ![](https://i.imgur.com/saiklo9.png)
 
+_**Interaction:**_  
+  * _light on fire with a fire bow, flint and steel, or similar item_
+
 _**Charcoal Grades:**_  
  _poor grade charcoal stacks drop the vanilla charcoal item_
   * **High**: _Jungle and Ironwood_
