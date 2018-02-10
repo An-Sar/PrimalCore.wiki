@@ -18,9 +18,13 @@ To produce charcoal burry the stacks with normal dirt. You can lite each stack d
 _**Interaction:**_  
   * _light on fire with a fire bow, flint and steel, or similar item_
 
+
 _**Charcoal Grades:**_  
  _poor grade charcoal stacks drop the vanilla charcoal item_
   * **High**: _Jungle and Ironwood_
   * **Good**: _Spruce and Acacia_
   * **Fair**: _Oak and Dark Oak_
   * **Poor**: _Birch and Yew_
+
+_**Related Pages:**_  
+ __
