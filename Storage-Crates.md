@@ -6,3 +6,9 @@ _Planned Feature: crates are meant to combine into a 2x2x2 multi-block combined 
 _Planned Feature: locks and or a trap kit will be attachable to deter unwanted players from snooping your loot_
 
 ![](https://i.imgur.com/pq1bFbh.png)
+
+Interaction:
+ * **Sneak-Clicking** _use an empty hand to easily pick up a crate without taking the time to break the block_
+
+Related Configs:
+ * **CRATES_RETAIN_INVENTORY** _control if crates should retain inventory when broken or picked up_
