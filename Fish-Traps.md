@@ -6,6 +6,7 @@ Catching one or more fish will consume the current bait item, until the trap is 
 
 ![](https://i.imgur.com/98fATh9.png)
 
+***
 _**Interaction:**_
  * **Sneak-Clicking** _allows the trap to be easily picked up, it will however drop whatever items are contained within_
 
