@@ -10,11 +10,14 @@
   * [Drying Racks](https://github.com/An-Sar/PrimalCore/wiki/Drying-Racks)
   * [Fish Traps](https://github.com/An-Sar/PrimalCore/wiki/Fish-Traps)
   * [Cauldron](https://github.com/An-Sar/PrimalCore/wiki/Cauldron)
-* Additional Blocks
+  * Hibatchi
+  * Quern
+* Additional Blocks/Items
   * Slats
   * [Ladders](https://github.com/An-Sar/PrimalCore/wiki/Ladders)
   * Drains & Grates
   * [Pitfall Spikes](https://github.com/An-Sar/PrimalCore/wiki/Pitfall-Traps)
+  * [Projectiles](https://github.com/An-Sar/PrimalCore/wiki/Projectiles)
 * World Gen
   * Stone Types
   * Ores
