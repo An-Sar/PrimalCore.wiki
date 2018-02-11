@@ -1,8 +1,8 @@
 To get started you will have to follow a few unique steps. You're first goal is to make some initial flint tools that will allow you to harvest wood, processing plant materials, and begin the normal crafting experience.
 
-![](https://i.imgur.com/EHLWMkv.png)
-
 Unable to effectively collect wood logs without a tool, you will begin by gathering Plant Fiber, vanilla [Sticks](https://minecraft.gamepedia.com/Stick), and Vanilla [Flint](https://minecraft.gamepedia.com/Flint). The fiber will drop from a variety of plants, such as grass, tall grass, and vines, additionally once you have a Work Blade a variety of other items will be able to produce fibers. Sticks are found by breaking leaf blocks. And finally flint drops normally from Gravel, and also has a small chance of dropping from dirt and sand.
+
+![](https://i.imgur.com/EHLWMkv.png)
 
 Plant Fiber allows you to craft Twine, which in turn when combined with the other items you have collected gives access to some initial flint tools.
 
