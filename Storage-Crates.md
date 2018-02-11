@@ -7,7 +7,7 @@ _Planned Feature: locks and or a trap kit will be attachable to deter unwanted p
 
 ![](https://i.imgur.com/pq1bFbh.png)
 
-Interaction:
+_**Interaction:**_
  * **Sneak-Clicking** _use an empty hand to easily pick up a crate without taking the time to break the block_
 
 _**Related Configs:**_
