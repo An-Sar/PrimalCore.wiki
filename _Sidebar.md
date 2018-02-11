@@ -15,4 +15,5 @@
   * [Ladders](https://github.com/An-Sar/PrimalCore/wiki/Ladders)
   * Drains
   * Smoke Grates
+  * [Pitfall Spikes](https://github.com/An-Sar/PrimalCore/wiki/Pitfall-Traps)
 * [Plants](https://github.com/An-Sar/PrimalCore/wiki/Plants)
