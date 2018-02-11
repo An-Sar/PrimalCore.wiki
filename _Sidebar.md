@@ -29,3 +29,4 @@
   * [Sharks](https://github.com/An-Sar/PrimalCore/wiki/Sharks)
   * Alligators
   * Rats
+  * Chupacabra
