@@ -4,7 +4,7 @@
   * [Charcoal](https://github.com/An-Sar/PrimalCore/wiki/Charcoal)
 * Storage
   * [Shelves](https://github.com/An-Sar/PrimalCore/wiki/Shelves)
-  * [Storage Crates](https://github.com/An-Sar/PrimalCore/wiki/Storage-Crates)
+  * [Crates](https://github.com/An-Sar/PrimalCore/wiki/Storage-Crates)
   * [Barrels](https://github.com/An-Sar/PrimalCore/wiki/Barrels)
 * Machines
   * [Drying Racks](https://github.com/An-Sar/PrimalCore/wiki/Drying-Racks)
