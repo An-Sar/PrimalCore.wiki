@@ -13,9 +13,9 @@ Primal adds numbers new plants, all varied and given to their own uses. The majo
   * [Cineris Cilium](https://github.com/An-Sar/PrimalCore/wiki/Equisetum-Cineris-Cilium)
   * [Corphyry Pachyptila](https://github.com/An-Sar/PrimalCore/wiki/Corphyry-Pachyptila)
 
-
-
 **Related Blocks**
+***
+
   * Loam
   * [Nether Earth/Farmland](https://github.com/An-Sar/PrimalCore/wiki/Nether-Earth)
   * Thatch
