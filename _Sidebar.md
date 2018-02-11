@@ -1,4 +1,5 @@
 * [Getting Started](https://github.com/An-Sar/PrimalCore/wiki/Getting-Started)
+  * [Day One](https://github.com/An-Sar/PrimalCore/wiki/Day-One)
   * [Flaked Flint](https://github.com/An-Sar/PrimalCore/wiki/Flaked-Flint)
   * [Charcoal](https://github.com/An-Sar/PrimalCore/wiki/Charcoal)
 * Storage
