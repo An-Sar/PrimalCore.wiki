@@ -1,4 +1,6 @@
 * [Getting Started](https://github.com/An-Sar/PrimalCore/wiki/Getting-Started)
+  * [Flaked Flint](https://github.com/An-Sar/PrimalCore/wiki/Flaked-Flint)
+  * [Charcoal](https://github.com/An-Sar/PrimalCore/wiki/Charcoal)
 * Storage
   * [Shelves](https://github.com/An-Sar/PrimalCore/wiki/Shelves)
   * [Storage Crates](https://github.com/An-Sar/PrimalCore/wiki/Storage-Crates)
