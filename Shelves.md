@@ -11,5 +11,5 @@ Crafting Table Slab, this slab shaped table functions as a vanilla crafting benc
 Interaction:
  * **Adding and Removing Items** _clicking on the top of the shelf in a 2x2 grid will allow placing and removing items_
 
-Related Configs:
+_**Related Configs:**_
  * **ENABLE_SHELF_SOUNDS** _placing items in a shelf plays a sound_
