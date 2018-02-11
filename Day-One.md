@@ -11,3 +11,5 @@ Your main priority will be to acquire a flint hatchet, crafting table, flint saw
 The details of these recipes can be found through [JEI](https://minecraft.curseforge.com/projects/just-enough-items-jei)
 
 Flint will need to be flaked in order to be used for crafting, you can read about the details of this process [here](https://github.com/An-Sar/PrimalCore/wiki/Flaked-Flint)
+
+Here is an overview of the most notable [Gameplay Changes](https://github.com/An-Sar/PrimalCore/wiki/Game-Play-Changes)
