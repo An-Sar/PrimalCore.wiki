@@ -4,7 +4,7 @@ A prime example of in-world crafting is stripping bark for use in [charcoal maki
 
 ![](https://i.imgur.com/pkPxuIX.png)
 
-Related Pages:
+_**Related Pages:**_
  * **[Charcoal](https://github.com/An-Sar/PrimalCore/wiki/Charcoal)**
  * **[Ladders](https://github.com/An-Sar/PrimalCore/wiki/Ladders)**
 
