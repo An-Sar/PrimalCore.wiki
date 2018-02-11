@@ -20,9 +20,9 @@
   * Stone Types
   * Ores
   * [Salt](https://github.com/An-Sar/PrimalCore/wiki/Salt)
+  * [Plants](https://github.com/An-Sar/PrimalCore/wiki/Plants)
 * Monsters
   * [Steppe Wolves](https://github.com/An-Sar/PrimalCore/wiki/Steppe-Wolf)
   * [Ovis Atre](https://github.com/An-Sar/PrimalCore/wiki/Ovis-Atre)
   * [Sharks](https://github.com/An-Sar/PrimalCore/wiki/Sharks)
   * Alligators
-* [Plants](https://github.com/An-Sar/PrimalCore/wiki/Plants)
