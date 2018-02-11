@@ -27,4 +27,4 @@ _**Charcoal Grades:**_
   * **Poor**: _Birch and Yew_
 
 _**Related Pages:**_  
- __
+ _https://github.com/An-Sar/PrimalCore/wiki/Work-Blades_
