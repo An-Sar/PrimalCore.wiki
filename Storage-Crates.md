@@ -10,5 +10,5 @@ _Planned Feature: locks and or a trap kit will be attachable to deter unwanted p
 Interaction:
  * **Sneak-Clicking** _use an empty hand to easily pick up a crate without taking the time to break the block_
 
-Related Configs:
+_**Related Configs:**_
  * **CRATES_RETAIN_INVENTORY** _control if crates should retain inventory when broken or picked up_
