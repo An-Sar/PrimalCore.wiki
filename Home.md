@@ -3,7 +3,7 @@ _**Welcome to the Official wiki for PrimalCore**_
 
 _These pages are currently under development, if you have any questions not answered or a request for pages to be added please stop by the [discord](https://discord.gg/j9jwW4X) and drop a line._
 
-PrimalCore may be included in any mod pack or server in so long as the proprietors abide by the [Minecraft EULA](https://account.mojang.com/documents/minecraft_eula).
+_PrimalCore may be included in any mod pack or server in so long as the proprietors abide by the [Minecraft EULA](https://account.mojang.com/documents/minecraft_eula)._
 
 PrimalCore is a survival mod with focus on early game mechanics, primitive technology, and making the world a harder and less forgiving place.
 
