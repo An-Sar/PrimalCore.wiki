@@ -1,11 +1,8 @@
-Work Blades are one of the primary tools available, usable as an effective weapon and crafting tool for both grid based and in-world recipes.
+Work Blades are one of the primary tools available early game, usable as an effective weapon, crafting tool, and in-world manipulation of blocks.
 
-![](https://i.imgur.com/jMHXFza.png)
+A prime example of in-world crafting is stripping bark for use in [charcoal making](https://github.com/An-Sar/PrimalCore/wiki/Charcoal), cutting dirt or grass paths into stair blocks, or carving smooth stone into a [Ladder Block](https://github.com/An-Sar/PrimalCore/wiki/Ladders)
 
-Work Blades are one of the primary tools in PrimalCore, offering a number of unique crafting recipes and in-world features.
-
-![](https://i.imgur.com/lX72c0u.png)
-
+![](https://i.imgur.com/pkPxuIX.png)
 
 Related Blocks:
  * **[Ladder Blocks](https://github.com/An-Sar/PrimalCore/wiki/Ladders)**
