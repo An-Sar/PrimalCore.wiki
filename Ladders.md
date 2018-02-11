@@ -4,6 +4,9 @@ Most importantly is that ladders can be stacked in-world by clicking a placed la
 
 ![](https://i.imgur.com/NQZe6XD.png)
 
+***
+_**Ladder Blocks**_
+
 In addition to the wooden ladders, with the use of a [Work Blade](https://github.com/An-Sar/PrimalCore/wiki/Work-Blades) certain common blocks such as vanilla smooth stone can be crafted in-world into a Ladder Block. These are very useful early game and can allow ascending or descending you're way out of a difficult position. Be warned however, the narrow nature of these ladders makes it quite easy to fall to one's early demise. In addition to being dangerous the ladder blocks can be difficult to see.
 
 ![](https://i.imgur.com/DrMmxuS.png)
