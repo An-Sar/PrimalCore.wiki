@@ -16,3 +16,5 @@ Primal adds numbers new plants, all varied and given to their own uses. The majo
 **Related Blocks**
   * Loam
   * [Nether Earth/Farmland](https://github.com/An-Sar/PrimalCore/wiki/Nether-Earth)
+  * Thatch
+  * [Cineris Thatch/Carpet](https://github.com/An-Sar/PrimalCore/wiki/Cineris-Thatch-and-Carpet)
