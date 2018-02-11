@@ -6,5 +6,6 @@ In addition to farmland, Nether Earth can be crafted into brick type blocks, use
 
 ![](https://i.imgur.com/0V5urvx.png)
 
-Interaction:
+***
+_**Interaction:**_
  * _Nether Farmland will "flatten" from impacts in a similar manner to normal vanilla farmland_
