@@ -16,4 +16,7 @@
   * Drains
   * Smoke Grates
   * [Pitfall Spikes](https://github.com/An-Sar/PrimalCore/wiki/Pitfall-Traps)
+* World Gen
+  * Slats
+  * [Salt](https://github.com/An-Sar/PrimalCore/wiki/Salt)
 * [Plants](https://github.com/An-Sar/PrimalCore/wiki/Plants)
