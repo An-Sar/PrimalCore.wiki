@@ -6,6 +6,7 @@ _The positive modifiers do not stack, the rack is either bonused or drying or no
 
 ![](https://i.imgur.com/ZLolv08.png)
 
+***
 _**Interaction:**_
  * **Adding and Removing Items** _clicking on the top of the rack in a 2x2 grid will allow placing and removing items_
 
