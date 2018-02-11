@@ -13,8 +13,7 @@
 * Additional Blocks
   * Slats
   * [Ladders](https://github.com/An-Sar/PrimalCore/wiki/Ladders)
-  * Drains
-  * Smoke Grates
+  * Drains & Grates
   * [Pitfall Spikes](https://github.com/An-Sar/PrimalCore/wiki/Pitfall-Traps)
 * World Gen
   * Stone Types
