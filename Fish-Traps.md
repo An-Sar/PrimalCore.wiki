@@ -6,10 +6,10 @@ Catching one or more fish will consume the current bait item, until the trap is 
 
 ![](https://i.imgur.com/98fATh9.png)
 
-Interaction:
+_**Interaction:**_
  * **Sneak-Clicking** _allows the trap to be easily picked up, it will however drop whatever items are contained within_
 
-Related Configs:
+_**Related Configs:**_
  * **FISH_TRAP_TICK_RATE** _controls the base number of ticks the block will use when scheduling an update_
  * **FISH_TRAP_BASE_CATCH** _base chance of fish trap catching fish_
  * **FISH_TRAP_BASE_JUNK** _base chance of fish trap catching junk_
