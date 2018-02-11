@@ -17,7 +17,8 @@
   * Smoke Grates
   * [Pitfall Spikes](https://github.com/An-Sar/PrimalCore/wiki/Pitfall-Traps)
 * World Gen
-  * Slats
+  * Stone Types
+  * Ores
   * [Salt](https://github.com/An-Sar/PrimalCore/wiki/Salt)
 * Monsters
   * [Steppe Wolves](https://github.com/An-Sar/PrimalCore/wiki/Steppe-Wolf)
