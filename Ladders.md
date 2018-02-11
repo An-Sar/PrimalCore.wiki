@@ -11,6 +11,7 @@ In addition to the wooden ladders, with the use of a [Work Blade](https://github
 
 ![](https://i.imgur.com/DrMmxuS.png)
 
+***
 _**Wooden Ladder Interaction:**_
  * **Sneak-Clicking** _use an empty hand to easily pick up the ladder without taking the time to break the block_
  * **Stacking Ladders** _clicking a placed ladder with another ladder will automatically place the new ladder in the up or down direction the player is facing_
