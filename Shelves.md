@@ -7,3 +7,9 @@ Crafting Table with Shelves, this blocks combines a shelf with a crafting grid, 
 Crafting Table Slab, this slab shaped table functions as a vanilla crafting bench, but will retain it's inventory. The slabs will also connect with adjacent storage crates allowing access to and from the crate's inventory.
 
 ![](https://i.imgur.com/o6rvG5E.png)
+
+Interaction:
+ * **Adding and Removing Items** _clicking on the top of the shelf in a 2x2 grid will allow placing and removing items_
+
+Related Configs:
+ * **ENABLE_SHELF_SOUNDS** _placing items in a shelf plays a sound_
