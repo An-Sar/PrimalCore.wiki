@@ -13,7 +13,7 @@ JEI Support, Recipe Example
 
 ![](https://i.imgur.com/eRE7J6e.png)
 
-Related Configs:
+_**Related Configs:**_
  * **CAULDRON_TICK_RATE** _NOT CURRENTLY USED_
  * **CAULDRON_HEAT_UP** _Amount that cauldron heat is incremented on each update with a valid heat source_
  * **CAULDRON_COOL_DOWN** _Amount that cauldron heat is decreased on each update without a valid heat source_
