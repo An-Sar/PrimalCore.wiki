@@ -12,6 +12,11 @@ Primal adds numbers new plants, all varied and given to their own uses. The majo
   * Strangle Weed
   * Equisetum Inanis
   * [Cineris Cilium](https://github.com/An-Sar/PrimalCore/wiki/Equisetum-Cineris-Cilium)
+
+***
+**Trees**
+  * Ironwood
+  * Yew
   * [Corphyry Pachyptila](https://github.com/An-Sar/PrimalCore/wiki/Corphyry-Pachyptila)
 
 ***
