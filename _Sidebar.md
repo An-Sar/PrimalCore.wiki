@@ -10,4 +10,9 @@
   * [Drying Racks](https://github.com/An-Sar/PrimalCore/wiki/Drying-Racks)
   * [Fish Traps](https://github.com/An-Sar/PrimalCore/wiki/Fish-Traps)
   * [Cauldron](https://github.com/An-Sar/PrimalCore/wiki/Cauldron)
+* Additional Blocks
+  * Slats
+  * [Ladders](https://github.com/An-Sar/PrimalCore/wiki/Ladders)
+  * Drains
+  * Smoke Grates
 * [Plants](https://github.com/An-Sar/PrimalCore/wiki/Plants)
