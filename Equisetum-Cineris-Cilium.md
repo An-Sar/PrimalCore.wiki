@@ -8,7 +8,8 @@ _Take great care moving Cineris outside it's native dimension. There are safe fa
 
 ![](https://i.imgur.com/9nEZyny.png)
 
-Related Configs:
+***
+_**Related Configs:**_
  * **ENABLE_CINERIS_GRASS** _enable or disable worldgen entirely_
  * **CINERIS_GRASS_AMOUNT** _control the amount of cineris produced during worldgen_
  * **DROPS_CINERIS_SEEDS** _chance of dropping seeds from Equisetum Cineris grass_
