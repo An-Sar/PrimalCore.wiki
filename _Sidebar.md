@@ -23,6 +23,7 @@
   * Ores
   * [Salt](https://github.com/An-Sar/PrimalCore/wiki/Salt)
   * [Plants](https://github.com/An-Sar/PrimalCore/wiki/Plants)
+  * [Flids](https://github.com/An-Sar/PrimalCore/wiki/Fluids)
 * Monsters
   * [Steppe Wolves](https://github.com/An-Sar/PrimalCore/wiki/Steppe-Wolf)
   * [Ovis Atre](https://github.com/An-Sar/PrimalCore/wiki/Ovis-Atre)
