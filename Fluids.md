@@ -10,7 +10,7 @@ _**Naturally Occuring**_
   * [Ovis Atre Milk](https://github.com/An-Sar/PrimalCore/wiki/Ovis-Atre-Milk)
 
 ***
-_**Created**_
+_**Player Made**_
   * [Tannin](https://github.com/An-Sar/PrimalCore/wiki/Tannin)
   * [Urushi](https://github.com/An-Sar/PrimalCore/wiki/Urushi)
   * [Paraffin](https://github.com/An-Sar/PrimalCore/wiki/Paraffin)
