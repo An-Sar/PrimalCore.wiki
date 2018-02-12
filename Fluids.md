@@ -1,5 +1,7 @@
 Primal adds numbers new fluids, some appear naturally in the world, while others are created by the player.
 
+![](https://i.imgur.com/tdMbIlm.png)
+
 ***
 _**Naturally Occuring**_
   * [Brine](https://github.com/An-Sar/PrimalCore/wiki/Brine)
@@ -12,8 +14,6 @@ _**Created**_
   * [Tannin](https://github.com/An-Sar/PrimalCore/wiki/Tannin)
   * [Urushi](https://github.com/An-Sar/PrimalCore/wiki/Urushi)
   * [Paraffin](https://github.com/An-Sar/PrimalCore/wiki/Paraffin)
-
-![](https://i.imgur.com/tdMbIlm.png)
 
 ***
 _**Related Blocks**_
