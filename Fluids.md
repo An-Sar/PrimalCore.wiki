@@ -17,5 +17,5 @@ _**Created**_
 
 ***
 _**Related Blocks**_
-  * [CauldronBarrels(https://github.com/An-Sar/PrimalCore/wiki/Barrels)
+  * [Barrels](https://github.com/An-Sar/PrimalCore/wiki/Barrels)
   * [Cauldron](https://github.com/An-Sar/PrimalCore/wiki/Cauldron)
