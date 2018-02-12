@@ -16,6 +16,6 @@ _**Player Made**_
   * [Paraffin](https://github.com/An-Sar/PrimalCore/wiki/Paraffin)
 
 ***
-_**Related Blocks**_
+_**Related Pages**_
   * [Barrels](https://github.com/An-Sar/PrimalCore/wiki/Barrels)
   * [Cauldron](https://github.com/An-Sar/PrimalCore/wiki/Cauldron)
