@@ -1,4 +1,4 @@
-Fluid and Item crafting. The cauldron is crafted from iron and stone, has a lid to protect the current contents, and a ladle item for removing items and checking on the current status of the contence.
+Fluid and Item crafting. The cauldron is crafted from iron and stone, has a lid to protect the current contents, and a _Cauldron Ladle_ for removing items and checking on the current status of the contense.
 
 ![](https://i.imgur.com/OAljtb9.png)
 
