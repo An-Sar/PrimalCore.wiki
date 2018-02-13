@@ -8,3 +8,4 @@ _There is a wide array for configuration options available, the details describe
 * Animals drop bones, Horses drop meat
 * Creepers can explode when set on fire
 * Falling onto leaves and a few other block types will absorb a percentage of the fall damage. Some block types will break as a result of this
+* Falling onto glass and other configurable block types will can break the blocks
