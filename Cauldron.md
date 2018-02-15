@@ -7,6 +7,8 @@ the cauldron and heat source, allowing heat to be effectively shut off when the 
 
 Item Ingredients are thrown in-world into the top of an open cauldron, they can be added at anytime, however leaving unused items in a heated cauldron for too long will result in the items being cooked into Cauldron Slag, a waste product. A lid is available to prevent player or item interaction with the cauldron contents.
 
+Over time Cauldron Slag will build up in unused ingredient slots, in addition ingredients that do not match a recipe will eventually cook into slag themselves.
+
 The Cauldron Ladle is an item crafted from various types of wood that when sneak-clicked on the side of the cauldron will display the current heat and status of the cauldron's contents. like wise sneak-clicking on the top will either remove a finished item, or fish randomly for ingredient items that may have been added.
 
 JEI Support, Recipe Example
