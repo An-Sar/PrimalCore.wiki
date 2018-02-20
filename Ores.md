@@ -1,7 +1,7 @@
 Primal adds numbers ores.
 
 ***
-  * Bog Iron
+  * [Bog Iron](https://github.com/An-Sar/PrimalCore/wiki/Bog-Iron)
   * Magnetite
   * [Satetsu](https://github.com/An-Sar/PrimalCore/wiki/Satetsu)
   * Earth Wax
