@@ -21,7 +21,7 @@
   * [Projectiles](https://github.com/An-Sar/PrimalCore/wiki/Projectiles)
 * World Gen
   * Stone Types
-  * Ores
+  * [Ores](https://github.com/An-Sar/PrimalCore/wiki/Ores)
   * [Salt](https://github.com/An-Sar/PrimalCore/wiki/Salt)
   * [Plants](https://github.com/An-Sar/PrimalCore/wiki/Plants)
   * [Fluids](https://github.com/An-Sar/PrimalCore/wiki/Fluids)
