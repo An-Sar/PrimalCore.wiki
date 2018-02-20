@@ -1,0 +1,1 @@
+Satetsu, the Iron Sand,  generates in sandy areas near water. The deposits vary in quality
