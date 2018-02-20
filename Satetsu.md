@@ -1,2 +1,3 @@
-Satetsu, 砂鉄, is an Iron Sand that is commonly found exposed in sandy areas near water. The deposits vary in quality, the darker shades yielding increasing purity.
+Satetsu, 砂鉄, is a rare Iron Sand found exposed in sandy areas near water. The deposits vary in quality, the darker shades yielding increasing purity. 
 
+![](https://i.imgur.com/1FEpuab.png)
