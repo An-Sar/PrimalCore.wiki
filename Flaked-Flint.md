@@ -2,7 +2,7 @@ Your first set of tools will be made from flint. In fact you will need a Flint H
 
 Flint needs to be "knapped" by hitting it in-world against a hard material such as stone, to produce the _flaked flint_ item used for the actual crafting.
 
-Other items can be flaked in a similar manner, quartz, emerald, diamond, obsidian. These higher level materials
+Other items can be flaked in a similar manner, quartz, emerald, diamond, etc... These higher level materials
 can only be flaked against blocks proportionally harder than stone.
  
 ![](https://nmd.so/images/flint-knapp.png)
