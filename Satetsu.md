@@ -1,1 +1,1 @@
-Satetsu, the Iron Sand,  generates in sandy areas near water. The deposits vary in quality
+Satetsu, 砂鉄, is an Iron Sand that is commonly found in sandy areas near water. The deposits vary in quality, the darker shades yielding increasing quality.
