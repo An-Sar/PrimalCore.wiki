@@ -6,7 +6,7 @@ Primal adds numbers new plants, all varied and given to their own uses. The majo
   * [Valus Omniferum](https://github.com/An-Sar/PrimalCore/wiki/Valus-Omniferum)
   * [Daucus Murn](https://github.com/An-Sar/PrimalCore/wiki/Daucus-Murn)
   * Devils' Tongue
-  * Sinuous Weed
+  * [Sinuous Weed](https://github.com/An-Sar/PrimalCore/wiki/Sinuous-Weed)
   * Cuscuta Infernum
   * Old Mans' Beard
   * Strangle Weed
