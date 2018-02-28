@@ -6,4 +6,4 @@ Take care, as many a traveler has failed to return when seeking this strange wee
 
 Max Height is three blocks
 
-![](https://i.imgur.com/l8RDWr8.png)
+![](https://i.imgur.com/U1wCt10.png)
