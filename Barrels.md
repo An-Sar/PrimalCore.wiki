@@ -1,4 +1,4 @@
-Barrels provide basic fluid storage, they come in various flavors of wood and can be fitted with a lid which allows the barrel to retain its contents while held as an item or in an inventory.
+Barrels provide basic fluid storage, they come in various flavors of wood and can be fitted with a lid which allows the barrel to retain its contents while held as an item or in an inventory. Lids can be removed by sneak-right clicking the top of the covered barrel, while clicking the side will pick-up the entire barrel.
 
 Buckets can be used to manually add or remove fluids, as well as bottles when the barrel contains a compatible fluid.
 
