@@ -9,10 +9,11 @@
   * [Crates](https://github.com/An-Sar/PrimalCore/wiki/Storage-Crates)
   * [Barrels](https://github.com/An-Sar/PrimalCore/wiki/Barrels)
 * Machines
-  * [Drying Racks](https://github.com/An-Sar/PrimalCore/wiki/Drying-Racks)
   * [Fish Traps](https://github.com/An-Sar/PrimalCore/wiki/Fish-Traps)
+  * [Drying Racks](https://github.com/An-Sar/PrimalCore/wiki/Drying-Racks)
+  * [Hibachi](https://github.com/An-Sar/PrimalCore/wiki/Hibachi)
   * [Cauldron](https://github.com/An-Sar/PrimalCore/wiki/Cauldron)
-  * Hibachi
+  * Dust Bin
   * Quern
 * Additional Blocks/Items
   * Slats
