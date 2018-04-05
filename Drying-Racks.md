@@ -17,7 +17,9 @@ _**Related Configs:**_
 
 _**CraftTweaker Support:**_
 `
-mods.primal.DryingRack.removeRecipe("recipe_name");
-mods.primal.DryingRack.addNonRottingRecipe("recipe_name", int_dry_time, <input_item>, <output_item>);
-mods.primal.DryingRack.addRottingRecipe("recipe_name", int_dry_time, int_rot_chance, <input_item>, <rot_item>, <output_item>);
+    mods.primal.DryingRack.removeRecipe("recipe_name");
+    
+    mods.primal.DryingRack.addNonRottingRecipe("recipe_name", int_dry_time, <input_item>, <output_item>);
+    
+    mods.primal.DryingRack.addRottingRecipe("recipe_name", int_dry_time, int_rot_chance, <input_item>, <rot_item>, <output_item>);
 `
