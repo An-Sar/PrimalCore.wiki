@@ -6,8 +6,8 @@ _**Interaction:**_
 
 _**Related Configs:**_
  * **HIBACHI_TICK_RATE** _controls the base number of ticks the block will use when scheduling an update_
- * **DRYING_RACK_DRY_TIME_MODIFIER** _% modifier to adjust recipe times_
- * **DRYING_RACK_ROT_MODIFIER** _chance modifier recipe has to produce a rotted item_
+ * **HIBACHI_COOK_TIME_MODIFIER** _% modifier to adjust recipe cook time_
+ * **HIBACHI_FUEL_TIME_MODIFIER** _% modifier to adjust fuel burn time_
 
 _**CraftTweaker Support:**_
 
