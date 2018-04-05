@@ -1,3 +1,8 @@
+The Hibachi can be used to cook various items, the functionality is very similar to the [Drying Racks](https://github.com/An-Sar/PrimalCore/wiki/Drying-Racks) with the addition of fuel.
+
+Hibachi must be stocked with fuel and lit by way of a fire source, in similar manner to torches or lanterns. Once lit, valid items will cook over time, slower than the vanilla furnace but faster than the primal [Drying Racks](https://github.com/An-Sar/PrimalCore/wiki/Drying-Racks).
+
+
 
 ***
 _**Interaction:**_
