@@ -15,6 +15,6 @@ _**CraftTweaker Support:**_
 
 `mods.primal.Hibachi.addNonBurningRecipe("recipe_name", int_cook_time, <input_item>, <output_item>);`
 
+_burning recipes are not currently implemented_
 `
-burning recipes are not currently implemented
 mods.primal.Hibachi.addBurningRecipe("recipe_name", int_cook_time, int_burn_chance, <input_item>, <burn_item>, <output_item>);`
