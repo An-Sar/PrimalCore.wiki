@@ -4,7 +4,19 @@ The Atre are highly territorial and will attack the majority of domesticated ani
 
 ![](https://i.imgur.com/d1JQiPd.png)
 
+_Ore Dictionary Names for Valid Food items:_
+    _"foodOvisAtre",_
+    _"foodPoison",_
+    _"foodRot",_
+    _"foodFat",_
+    _"listAllmeatraw",_
+    _"listAllmeatrotten",_
+    _"listAllfishraw",_
+    _"listAllfishrotten"_
+
 Related Configs:
- * **ENABLE_NETHER_SHEEP** _enable or disable natural spawning_
- * **SPAWN_NETHER_SHEEP** _set the spawn weight_
- * **STATS_NETHER_SHEEP** _set basic entity stats: speed, health, attack damage, follow range, knockback resistance_
+ * **OVIS_ATRE_SPAWN_WEIGHT** _set the spawn weight_
+ * **OVIS_ATRE_STATS** _set basic entity stats: speed, health, attack damage, follow range, knockback resistance_
+* **OVIS_ATRE_FOOD_WHITELIST** _add dictionary name "foodOvisAtre" to arbitrary items that should be valid food_
+* **OVIS_ATRE_FOOD_BLACKLIST** _remove arbitrary items that would otherwise be considered valid food_
+
