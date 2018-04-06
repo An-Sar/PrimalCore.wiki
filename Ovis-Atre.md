@@ -5,22 +5,15 @@ The Atre are highly territorial and will attack the majority of domesticated ani
 ![](https://i.imgur.com/d1JQiPd.png)
 
 _Ore Dictionary Names for Valid Food items:_
-`
-"foodOvisAtre"
+* "foodOvisAtre"
+* "foodPoison"
+* "foodRot"
+* "foodFat"
+* "listAllmeatraw"
+* "listAllmeatrotten"
+* "listAllfishraw"
+* "listAllfishrotten"
 
-"foodPoison"
-
-"foodRot"
-"foodFat"
-
-    _"listAllmeatraw",_
-
-    _"listAllmeatrotten",_
-
-    _"listAllfishraw",_
-
-    _"listAllfishrotten"_
-`
 
 Related Configs:
  * **OVIS_ATRE_SPAWN_WEIGHT** _set the spawn weight_
