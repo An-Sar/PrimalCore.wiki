@@ -6,13 +6,12 @@ The Atre are highly territorial and will attack the majority of domesticated ani
 
 _Ore Dictionary Names for Valid Food items:_
 `
-    _"foodOvisAtre",_
+"foodOvisAtre"
 
-    _"foodPoison",_
+"foodPoison"
 
-    _"foodRot",_
-
-    _"foodFat",_
+"foodRot"
+"foodFat"
 
     _"listAllmeatraw",_
 
