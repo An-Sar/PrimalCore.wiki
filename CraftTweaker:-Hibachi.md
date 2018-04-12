@@ -1,4 +1,4 @@
-_Non-Rotting Recipes provide short-hand for skipping the rot output and chance values, these recipes always produce the successful output:_
+_Non-Burning Recipes provide short-hand for skipping the burn output and chance values, these recipes always produce the successful output:_
 
 ```
 mods.primal.Hibachi.addNonBurningRecipe(
