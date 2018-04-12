@@ -1,5 +1,3 @@
-_Rotting Recipes_
-
 _Non-Rotting Recipes provide short-hand for skipping the rot output and chance values, these recipes always produce the successful output:_
 
 ```
