@@ -19,13 +19,3 @@ _**Related Configs:**_
  * **HIBACHI_TICK_RATE** _controls the base number of ticks the block will use when scheduling an update_
  * **HIBACHI_COOK_TIME_MODIFIER** _% modifier to adjust recipe cook time_
  * **HIBACHI_FUEL_TIME_MODIFIER** _% modifier to adjust fuel burn time_
-
-_**CraftTweaker Support:**_
-
-`mods.primal.Hibachi.removeRecipe("recipe_name");`
-
-`mods.primal.Hibachi.addNonBurningRecipe("recipe_name", int_cook_time, <input_item>, <output_item>);`
-
-_burning recipes are not currently implemented_
-`
-mods.primal.Hibachi.addBurningRecipe("recipe_name", int_cook_time, int_burn_chance, <input_item>, <burn_item>, <output_item>);`
