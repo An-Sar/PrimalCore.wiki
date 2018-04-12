@@ -5,6 +5,6 @@ Flint needs to be flaked by hitting it in-world against a hard material such as 
 Other items can be flaked in a similar manner, quartz, emerald, diamond, etc... These higher level materials
 can only be flaked against blocks proportionally harder than stone.
 
-_[Craft Tweaker Support](https://github.com/An-Sar/PrimalCore/wiki/CraftTweaker:-Flake)_
+_[Craft Tweaker Support](https://github.com/An-Sar/PrimalCore/wiki/CraftTweaker:-Flaking)_
  
 ![](https://nmd.so/images/flint-knapp.png)
