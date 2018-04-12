@@ -4,6 +4,7 @@
   * [Charcoal](https://github.com/An-Sar/PrimalCore/wiki/Charcoal)
   * [Game Play Changes](https://github.com/An-Sar/PrimalCore/wiki/Game-Play-Changes)
   * [CraftTweaker](https://github.com/An-Sar/PrimalCore/wiki/CraftTweaker)
+  * [Videos](https://github.com/An-Sar/PrimalCore/wiki/Videos)
 * Storage
   * [Shelves](https://github.com/An-Sar/PrimalCore/wiki/Shelves)
   * [Crates](https://github.com/An-Sar/PrimalCore/wiki/Storage-Crates)
