@@ -1,5 +1,3 @@
-### **_Drying Rack_**
-
 _Rotting Recipes_
 
 ```
