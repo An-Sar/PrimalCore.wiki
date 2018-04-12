@@ -7,6 +7,7 @@ _The positive modifiers do not stack, the rack is either bonused or drying or no
 ![](https://i.imgur.com/ZLolv08.png)
 
 _**Recipes**_
+
 _some drying recipes have a chance of producing a rotten version of the output item, such as soiled hide or rotten meat. other recipes will always produce the successful output_
 
 _[Craft Tweaker Support](https://github.com/An-Sar/PrimalCore/wiki/CraftTweaker:-Drying-Rack)_
