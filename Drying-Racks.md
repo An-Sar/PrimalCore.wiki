@@ -4,7 +4,7 @@ The success rate of drying recipes is affected by the surrounding environment, d
 
 _The positive modifiers do not stack, the rack is either bonused or drying or not._
 
-* [Craft Tweaker Support](https://github.com/An-Sar/PrimalCore/wiki/CraftTweaker:-Drying-Rack)
+[Craft Tweaker Support](https://github.com/An-Sar/PrimalCore/wiki/CraftTweaker:-Drying-Rack)
 
 ![](https://i.imgur.com/ZLolv08.png)
 
