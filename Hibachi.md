@@ -4,6 +4,12 @@ Hibachi must be stocked with fuel and lit by way of a fire source, in similar ma
 
 ![](https://i.imgur.com/soJsOYX.png)
 
+_**Recipes**_
+
+_some hibachi recipes will have a chance of producing a burned version of the output item, such as burned meat. other recipes will always produce the successful output. This feature is not currently implemented_
+
+_[Craft Tweaker Support](https://github.com/An-Sar/PrimalCore/wiki/CraftTweaker:-Hibachi)_
+
 ***
 _**Interaction:**_
  * **Adding and Removing Items** _clicking on the top of the hibach in a 2x2 grid will allow placing and removing items, like wise, fuel is added by clicking the lower compartment_
