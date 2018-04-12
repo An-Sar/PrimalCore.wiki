@@ -1,16 +1,8 @@
+**_Drying Rack_**
+`mods.primal.DryingRack.removeRecipe(String recipe_name);`
 
-#mods.primal.DryingRack.removeRecipe("hide_tanned_pigman");
-#mods.primal.Hibachi.removeRecipe("wolf_meat");
-#mods.primal.Flake.removeRecipe("flint");
+`mods.primal.DryingRack.addRottingRecipe(String recipe_name, int dry_time, int rot_chance, IItemStack input_item, IItemStack rot_output, IItemStack output>);`
 
-#mods.primal.DryingRack.addNonRottingRecipe("mud_to_diamonds", 6, <primal:mud_clump>, <minecraft:diamond>);
-#mods.primal.DryingRack.addNonRottingRecipe("rocks_to_diamonds", 6, <ore:rock>, <minecraft:diamond>);
+Non-Rotting recipes provide short-hand for skipping the rot output and chance values, these recipes always produce the successful output:
+`mods.primal.DryingRack.addNonRottingRecipe(String recipe_name, int dry_time, IItemStack input IItemStack output);`
 
-#mods.primal.Hibachi.addNonBurningRecipe("beef_for_dinner", 6, <minecraft:beef>, <minecraft:cooked_beef>);
-
-#mods.primal.Flake.addRecipe("rocks_for_diamonds", 1.5F, 0.45F, 0.9F, <ore:rock>, <minecraft:diamond>);
-#mods.primal.Flake.addRecipe("diamonds_for_rocks", 1.5F, 0.45F, 0.9F, <minecraft:diamond>, <primal:rock_stone>, <primal:rock_andesite>);
-#mods.primal.Flake.addRecipe("dye_1", 1.5F, 0.45F, 0.9F, <minecraft:red_flower>, <minecraft:dye:1>);
-
-mods.primal.DryingRack.addNonRottingRecipe("dirt_to_diamonds", 2, <minecraft:dirt>, <minecraft:diamond_block>);
-mods.primal.Hibachi.addNonBurningRecipe("dirt_to_diamonds", 2, <minecraft:dirt>, <minecraft:diamond_block>);
