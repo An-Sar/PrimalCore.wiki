@@ -1,4 +1,4 @@
-## **_Drying Rack_**
+### **_Drying Rack_**
 
 _Rotting Recipes_
 
