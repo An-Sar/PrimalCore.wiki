@@ -1,10 +1,10 @@
-_**block_hardness** is the minimum required hardness of the block used in-world, for example normal smooth stone has a hardness of 1.5F
+**block_hardness** is the minimum required hardness of the block used in-world, for example normal smooth stone has a hardness of 1.5F
 
 **flake_difficulty** is the chance that a given flaking attempt with attempt to flake the item, 
 
 **failure_chance** is the chance of a successful flaking attempt failing and resulting in the loss of the input item without anything returned as output. 
 
-It is possible to supply multiple output items_
+It is possible to supply multiple output items
 
 ```
 mods.primal.Flake.addRecipe(
