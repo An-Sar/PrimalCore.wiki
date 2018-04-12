@@ -9,7 +9,7 @@ mods.primal.Hibachi.addNonBurningRecipe(
 );
 ```
 
-_Currently burning recipes are not implemented, but in theory it will function in a similar manner to Drying recipes that have chance of producing rotten items_
+_Currently burning recipes are not implemented, but in theory it will function in a similar manner to Drying recipes that have a chance of producing rotten items_
 
 ```
 mods.primal.Hibachi.addBurningRecipe(
