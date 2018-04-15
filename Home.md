@@ -10,3 +10,7 @@ PrimalCore is a survival mod with focus on early game mechanics, primitive techn
 The default configuration effects many of the first steps a player will take, such as replacing wooden and stone tools with flaked flint, changing the harvesting and crafting for items such as wooden logs, planks, and slabs to require the use of tools, and adding new threats and resources to the world in the form of world generation and monsters. Every major feature can be configured or disabled, compatibility is a primary focus, feedback on how well we play with other mods is greatly appreciated!
 
 ![](https://i.imgur.com/gDrBNFG.png)
+
+### _**Related Wikis:**_
+* [MagnumOpus](https://github.com/An-Sar/MagnumOpus/wiki)
+* [Kitsu's ForgeCraft](https://sites.google.com/view/forgecraft/)
