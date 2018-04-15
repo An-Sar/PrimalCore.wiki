@@ -12,5 +12,5 @@ The default configuration effects many of the first steps a player will take, su
 ![](https://i.imgur.com/gDrBNFG.png)
 
 ### _Related Wikis:_
-_* [MagnumOpus](https://github.com/An-Sar/MagnumOpus/wiki)_
-_* [Kitsu's ForgeCraft](https://sites.google.com/view/forgecraft/)_
+* _[MagnumOpus](https://github.com/An-Sar/MagnumOpus/wiki)_
+* _[Kitsu's ForgeCraft](https://sites.google.com/view/forgecraft/)_
