@@ -33,7 +33,6 @@ mods.primal.Hibachi.removeRecipe(String recipe_name);
 **_Existing Recipes_**
 
 ```
-
 vanilla_beef = Items.COOKED_BEEF
 vanilla_pork = Items.COOKED_PORKCHOP
 vanilla_mutton = Items.COOKED_MUTTON
@@ -63,7 +62,6 @@ brown_mushroom = Primal.MUSHROOM_COOKED
 sinuous_spores = Primal.SINUOUS_RESIN
 clay_terra_clump = Primal.TERRACOTTA_BRICK
 clay_cinis_clump = Primal.CINISCOTTA_BRICK
-
 ```
 
 
