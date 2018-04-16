@@ -30,7 +30,7 @@ mods.primal.Hibachi.removeRecipe(String recipe_name);
 
 ```
 
-**_Existing Recipes_**
+**_Existing Recipe Names_**
 
 ```
 vanilla_beef         = Items.COOKED_BEEF
