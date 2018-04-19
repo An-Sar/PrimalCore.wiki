@@ -1,9 +1,7 @@
 ![Primal Core](https://nmd.so/images/primal-acsii.png)
 _**Welcome to the Official wiki for PrimalCore**_
 
-_These pages are currently under development, if you have any questions not answered or a request for pages to be added please stop by the [discord](https://discord.gg/j9jwW4X) and drop a line. _
-
-_View the running [Change Log](https://www.dropbox.com/s/57npvh64dvdqwgj/changelog.txt)_
+_These pages are currently under development, if you have any questions not answered or a request for pages to be added please stop by the [discord](https://discord.gg/j9jwW4X) and drop a line. View the running [Change Log](https://www.dropbox.com/s/57npvh64dvdqwgj/changelog.txt)_
 
 _PrimalCore may be included in any mod pack or server in so far as the proprietors abide by the [Minecraft EULA](https://account.mojang.com/documents/minecraft_eula)._
 
