@@ -15,6 +15,10 @@ JEI Support, Recipe Example
 
 ![](https://i.imgur.com/eRE7J6e.png)
 
+_some drying recipes have a chance of producing a rotten version of the output item, such as soiled hide or rotten meat. other recipes will always produce the successful output_
+
+_[Craft Tweaker Support](https://github.com/An-Sar/PrimalCore/wiki/CraftTweaker:-Drying-Rack)_
+
 _**Related Configs:**_
  * **CAULDRON_TICK_RATE** _NOT CURRENTLY USED_
  * **CAULDRON_HEAT_UP** _Amount that cauldron heat is incremented on each update with a valid heat source_
