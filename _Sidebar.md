@@ -15,6 +15,7 @@
   * [Fish Traps](https://github.com/An-Sar/PrimalCore/wiki/Fish-Traps)
   * Dust Bin
   * Quern
+  * Mud Smelting Furnace
 * Additional Blocks/Items
   * Slats
   * [Ladders](https://github.com/An-Sar/PrimalCore/wiki/Ladders)
