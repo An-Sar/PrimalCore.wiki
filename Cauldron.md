@@ -15,9 +15,9 @@ JEI Support, Recipe Example
 
 ![](https://i.imgur.com/eRE7J6e.png)
 
-_some drying recipes have a chance of producing a rotten version of the output item, such as soiled hide or rotten meat. other recipes will always produce the successful output_
+_Cauldron Recipes require at the very least an input fluid, and in turn can consume that fluid as part of the recipe or convert that fluid into a new output fluid. In addition the cauldron can hold up to four slots of input items, with two possible output slots._
 
-_[Craft Tweaker Support](https://github.com/An-Sar/PrimalCore/wiki/CraftTweaker:-Drying-Rack)_
+_[Craft Tweaker Support](https://github.com/An-Sar/PrimalCore/wiki/CraftTweaker:-Cauldron)_
 
 _**Related Configs:**_
  * **CAULDRON_TICK_RATE** _NOT CURRENTLY USED_
