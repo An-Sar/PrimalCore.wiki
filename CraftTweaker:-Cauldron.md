@@ -15,8 +15,6 @@ mods.primal.Cauldron.addRecipe(
 );
 ```
 
-
-
 Removing Recipes, currently this is done through the recipe name
 
 ```
