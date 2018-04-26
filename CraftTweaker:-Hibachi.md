@@ -19,7 +19,7 @@ mods.primal.Hibachi.addBurningRecipe(
     IIngredient input_item, 
     IItemStack rot_output, 
     IItemStack output
->);
+);
 ```
 
 Removing Recipes, currently this is done through the recipe name
