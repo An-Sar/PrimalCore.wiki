@@ -1,5 +1,7 @@
 _Cauldron Recipes require at the very least an input fluid, and in turn can consume that fluid as part of the recipe or convert that fluid into a new output fluid. In addition the cauldron can hold up to four slots of input items, with two possible output slots._
 
+## This is getting updated in the next release, check back soon for details
+
 ```
 mods.primal.Cauldron.addRecipe(
     String recipe_name, 
