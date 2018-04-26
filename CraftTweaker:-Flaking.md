@@ -14,7 +14,7 @@ mods.primal.Flake.addRecipe(
     float failure_chance, 
     IIngredient input, 
     IItemStack... output
->);
+);
 ```
 
 Removing Recipes, currently this is done through the recipe name
