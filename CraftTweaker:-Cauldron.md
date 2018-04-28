@@ -24,5 +24,9 @@ mods.primal.Cauldron.removeRecipe(String recipe_name);
 **_Existing Recipe Names_**
 
 ```
+recipe name          = output item
+------------------------------------
+
+coming soon
 
 ```
