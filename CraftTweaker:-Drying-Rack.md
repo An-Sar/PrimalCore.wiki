@@ -33,8 +33,8 @@ mods.primal.DryingRack.removeRecipe(String recipe_name);
 _**Existing Recipe Names**_
 
 ```
-recipe name                      = output item
-------------------------------------------------------------------------
+recipe name              = output item
+------------------------------------------------
 thatching 				 = Primal.THATCHING_DRY
 corn_stalk 				 = Primal.CORN_STALK_DRY
 valus_stalk 			 = Primal.VALUS_STALK_WITHERED
