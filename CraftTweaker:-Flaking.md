@@ -28,8 +28,9 @@ mods.primal.Flake.removeRecipe(String recipe_name);
 **_Existing Recipe Names_**
 
 ```
-// Vanilla Food Pantry Red Flint
-red_flint	  	= Primal.FLINT_FLAKE
+recipe name     = output item
+------------------------------------------
+red_flint	  	= Primal.FLINT_FLAKE // input is Vanilla Food Pantry Red Flint
 flint		  	= Primal.FLINT_FLAKE
 flint_flake	  	= Primal.FLINT_POINT
 quartz		  	= Primal.QUARTZ_FLAKE
