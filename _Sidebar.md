@@ -13,7 +13,7 @@
   * [Fish Traps](https://github.com/An-Sar/PrimalCore/wiki/Fish-Traps)
   * [Drying Racks](https://github.com/An-Sar/PrimalCore/wiki/Drying-Racks)
   * Quern
-  * Mud Smelting Furnace
+  * [Mud Smeltery](https://github.com/An-Sar/PrimalCore/wiki/Mud-Smeltery)
   * [Hibachi](https://github.com/An-Sar/PrimalCore/wiki/Hibachi)
   * [Cauldron](https://github.com/An-Sar/PrimalCore/wiki/Cauldron)
 * Additional Blocks/Items
