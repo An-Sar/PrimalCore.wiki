@@ -4,4 +4,4 @@ Currently the following recipes have support:
 * [Hibachi](https://github.com/An-Sar/PrimalCore/wiki/CraftTweaker:-Hibachi)
 * [Smeltery](https://github.com/An-Sar/PrimalCore/wiki/CraftTweaker:-Smeltery)
 * [Cauldron](https://github.com/An-Sar/PrimalCore/wiki/CraftTweaker:-Cauldron)
-* [In-World Flaking](https://github.com/An-Sar/PrimalCore/wiki/CraftTweaker:-Flaking)
+* [Flaking In-World](https://github.com/An-Sar/PrimalCore/wiki/CraftTweaker:-Flaking)
