@@ -1,5 +1,5 @@
 
-![](https://i.imgur.com/xBkkeDX.png)
+![](https://i.imgur.com/suKWMch.png)
 
 _**Recipes**_
 
