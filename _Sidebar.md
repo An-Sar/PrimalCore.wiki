@@ -16,6 +16,7 @@
   * [Smeltery](https://github.com/An-Sar/PrimalCore/wiki/Smeltery)
   * [Hibachi](https://github.com/An-Sar/PrimalCore/wiki/Hibachi)
   * [Cauldron](https://github.com/An-Sar/PrimalCore/wiki/Cauldron)
+  * Tree Tap
 * Additional Blocks/Items
   * Slats
   * [Ladders](https://github.com/An-Sar/PrimalCore/wiki/Ladders)
