@@ -5,3 +5,4 @@ Currently the following recipes have support:
 * [Smeltery](https://github.com/An-Sar/PrimalCore/wiki/CraftTweaker:-Smeltery)
 * [Cauldron](https://github.com/An-Sar/PrimalCore/wiki/CraftTweaker:-Cauldron)
 * [Flaking In-World](https://github.com/An-Sar/PrimalCore/wiki/CraftTweaker:-Flaking)
+* [Tools In-World](https://github.com/An-Sar/PrimalCore/wiki/CraftTweaker:-Tools)
