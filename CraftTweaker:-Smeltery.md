@@ -15,6 +15,8 @@ _Removing Recipes, currently this is done through the recipe name_
 
 ```
 
+mods.primal.Smelter.removeAll()
+
 mods.primal.Smelter.removeRecipe(String recipe_name);
 
 ```
