@@ -21,6 +21,8 @@ Removing Recipes, currently this is done through the recipe name
 
 ```
 
+mods.primal.Flake.removeAll();
+
 mods.primal.Flake.removeRecipe(String recipe_name);
 
 ```
@@ -47,3 +49,5 @@ bone			= Primal.BONE_FLAKE
 bone_sharp		= Primal.BONE_FLAKE
 bone_flake		= Primal.BONE_POINT
 ```
+recipe name     = output item
+------------------------------------------
