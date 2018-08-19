@@ -25,6 +25,7 @@ mods.primal.Hibachi.addBurningRecipe(
 Removing Recipes, currently this is done through the recipe name
 
 ```
+mods.primal.Hibachi..removeAll()
 
 mods.primal.Hibachi.removeRecipe(String recipe_name);
 
