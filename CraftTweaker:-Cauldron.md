@@ -16,6 +16,7 @@ mods.primal.Cauldron.addRecipe(
 _Removing Recipes, currently this is done through the recipe name_
 
 ```
+
 mods.primal.Cauldron.removeAll()
 
 mods.primal.Cauldron.removeRecipe(String recipe_name);
