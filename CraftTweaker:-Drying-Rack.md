@@ -25,6 +25,7 @@ mods.primal.DryingRack.addNonRottingRecipe(
 Removing Recipes, currently this is done through the recipe name
 
 ```
+mods.primal.DryingRack.removeAll()
 
 mods.primal.DryingRack.removeRecipe(String recipe_name);
 
