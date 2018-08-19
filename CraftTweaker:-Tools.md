@@ -8,7 +8,7 @@ All values other than **input_block** are considered optional, however it is ass
 
 **output_block** will either be a valid block state that replaces **input_block** or is assumed to be air which effectively removes the target block, as seen with axe recipes for splitting logs.
  
-**output_orientation** by default normal is used, facing is useful for output that should inherit facing from the player, such as the work blade making dirt stairs 
+**output_orientation** by default normal is used, facing is useful for output that should inherit facing from the player, such as the work blade making dirt stairs. current "log" orientation is not fully implemented
 ```
 normal, facing, log
 ```
