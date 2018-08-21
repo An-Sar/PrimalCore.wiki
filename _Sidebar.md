@@ -21,7 +21,7 @@
   * [Pitfall Spikes](https://github.com/An-Sar/PrimalCore/wiki/Pitfall-Traps)
   * [Projectiles](https://github.com/An-Sar/PrimalCore/wiki/Projectiles)
 * World Gen
-  * Stone Types
+  * [Stone Types](https://github.com/An-Sar/PrimalCore/wiki/Stone)
   * [Ores](https://github.com/An-Sar/PrimalCore/wiki/Ores)
   * [Salt](https://github.com/An-Sar/PrimalCore/wiki/Salt)
   * [Plants](https://github.com/An-Sar/PrimalCore/wiki/Plants)
