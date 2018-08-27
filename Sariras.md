@@ -1,4 +1,4 @@
-![](https://i.imgur.com/suKWMch.png)
+![](https://i.imgur.com/GuPbmLk.png)
 
 The Sariras is an urn-like bloomery style furnace. Removing the lid, recipe ingredients are added through the opening in the top similar to the cauldron. Once loaded, replace the lid and ignite the sariras from the front, if the recipe ingredients are valid the furnace will light producing fire and smoke particles.
 
