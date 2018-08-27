@@ -1,4 +1,4 @@
-The Sariras is a small urn-like bloomery style furnace. It is crafted from clays or mud and comes with a built in lid.
+The Sariras is a small urn-like bloomery style furnace. Crafted from mineral rich clays or dried mud and comes with a built in lid. 
 
 ![](https://i.imgur.com/GuPbmLk.png)
 
