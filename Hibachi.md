@@ -6,7 +6,7 @@ Hibachi must be stocked with fuel and lit by way of a fire source, in similar ma
 
 _**Recipes**_
 
-_some hibachi recipes will have a chance of producing a burned version of the output item, such as burned meat. other recipes will always produce the successful output. This feature is not currently implemented_
+_Hibachi automatically pull in vanilla furnace recipes that involves food items_
 
 _[Craft Tweaker Support](https://github.com/An-Sar/PrimalCore/wiki/CraftTweaker:-Hibachi)_
 
