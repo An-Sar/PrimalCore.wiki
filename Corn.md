@@ -5,3 +5,6 @@ The ripe cobs can be directly harvested by right clicking on the plant, in turn 
 ![](https://i.imgur.com/pnju71K.png)
 
 ![](https://i.imgur.com/6CBr0xz.png)
+
+![](https://https://i.imgur.com/f3Y7QNr.png)
+
