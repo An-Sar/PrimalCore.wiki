@@ -15,7 +15,7 @@
   * [Hibachi](https://github.com/An-Sar/PrimalCore/wiki/Hibachi)
   * [Cauldron](https://github.com/An-Sar/PrimalCore/wiki/Cauldron)
 * Additional Blocks/Items
-  * [Slats](https://github.com/An-Sar/PrimalCore/wiki/Slats)
+  * [Thatch/Slats](https://github.com/An-Sar/PrimalCore/wiki/Thatch-and-Slats)
   * [Ladders](https://github.com/An-Sar/PrimalCore/wiki/Ladders)
   * Drains & Grates
   * [Pitfall Spikes](https://github.com/An-Sar/PrimalCore/wiki/Pitfall-Traps)
