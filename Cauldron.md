@@ -20,7 +20,8 @@ _Cauldron Recipes require at the very least an input fluid, and in turn can cons
 _[Craft Tweaker Support](https://github.com/An-Sar/PrimalCore/wiki/CraftTweaker:-Cauldron)_
 
 _**Related Configs:**_
- * **CAULDRON_TICK_RATE** _NOT CURRENTLY USED_
+ * **FLUID_SPONGE_ITEMS** _Defines a list of items that can be uses to remove unwanted fluid from either a cauldron or barrel_
+ * **CAULDRON_TICK_RATE** _Determines how quickly the cauldron updates_
  * **CAULDRON_HEAT_UP** _Amount that cauldron heat is incremented on each update with a valid heat source_
  * **CAULDRON_COOL_DOWN** _Amount that cauldron heat is decreased on each update without a valid heat source_
  * **CAULDRON_SLAG_CHANCE** _Chance of items left in a cauldron turning into Cauldron Slag_
