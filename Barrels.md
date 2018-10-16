@@ -6,4 +6,5 @@ When hit with a spare hand or jumped upon when covered the barrel will make a so
 
 ![](https://i.imgur.com/1BTHXre.png)
 
+_**Related Configs:**_
  * **FLUID_SPONGE_ITEMS** _Defines a list of items that can be uses to remove unwanted fluid from either a cauldron or barrel_
