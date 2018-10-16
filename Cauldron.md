@@ -1,5 +1,7 @@
 Fluid and Item crafting. The cauldron is crafted from iron and stone, has a lid to protect the current contents, and a _Cauldron Ladle_ for removing items and checking on the current status of the contents.
 
+By default either Ovis Atre wool or a vanilla sponge can be used to remove unwanted fluids from the cauldron.
+
 ![](https://i.imgur.com/NcSwRRV.png)
 
 Recipes require a heat source placed below the Cauldron, fire, lava or a similar block. A drain can sit between 
