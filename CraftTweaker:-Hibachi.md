@@ -23,7 +23,7 @@ _Existing Recipe Names can be printed to the chat/console through an in-game com
 
 ```
 
-/primal recipes cauldron
+/primal recipes hibachi
 
 ```
 
