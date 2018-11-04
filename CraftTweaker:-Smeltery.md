@@ -11,7 +11,7 @@ mods.primal.Smelter.addRecipe(
 );
 ```
 
-_Removing Recipes, currently this is done through the recipe name_
+_Removing Recipes, currently this is done through the recipe name, it should be full form modid:recipe_name_
 
 ```
 
@@ -21,23 +21,10 @@ mods.primal.Smelter.removeRecipe(String recipe_name);
 
 ```
 
-**_Existing Recipe Names_**
+_Existing Recipe Names can be printed to the chat/console through an in-game command_
 
 ```
-recipe name          = output item
-------------------------------------
-bone_ash             = Bone Ash
-wolf_ash             = Wolf Ash
-yew_ash              = Yew Ash
-ironwood_ash         = Ironwood Ash
-soul_residue         = Nether Brick
-bog_iron             = Pig Iron Nugget
-magnetite_ore        = Wootz Nugget
-soul_sand            = Soul Glass
-satetsu_poor_glass   = Iron Glass
-satetsu_fair_glass   = Iron Glass
-satetsu_good_glass   = Iron Glass
-satetsu_high_glass   = Iron Glass
-satetsu_pure_glass   = Iron Glass
+
+/primal recipes smelter
 
 ```
