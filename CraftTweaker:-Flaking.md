@@ -17,7 +17,7 @@ mods.primal.Flake.addRecipe(
 );
 ```
 
-Removing Recipes, currently this is done through the recipe name
+_Removing Recipes, currently this is done through the recipe name, it should be full form modid:recipe_name_
 
 ```
 
@@ -27,25 +27,11 @@ mods.primal.Flake.removeRecipe(String recipe_name);
 
 ```
 
-**_Existing Recipe Names_**
+
+_Existing Recipe Names can be printed to the chat/console through an in-game command_
 
 ```
-recipe name     = output item
-------------------------------------------
-red_flint	  	= Primal.FLINT_FLAKE // input is Vanilla Food Pantry Red Flint
-flint		  	= Primal.FLINT_FLAKE
-flint_flake	  	= Primal.FLINT_POINT
-quartz		  	= Primal.QUARTZ_FLAKE
-quartz_flake  	        = Primal.QUARTZ_POINT
-emerald		  	= Primal.EMERALD_FLAKE
-emerald_flake 	        = Primal.EMERALD_POINT
-diamond		  	= Primal.DIAMOND_FLAKE
-diamond_flake 	        = Primal.DIAMOND_POINT   
-opal		  	= Primal.OPAL_FLAKE
-opal_flake		= Primal.OPAL_POINT
-obsidian_shard 	        = Primal.OBSIDIAN_FLAKE
-obsidian_flake	        = Primal.OBSIDIAN_POINT
-bone			= Primal.BONE_FLAKE
-bone_sharp		= Primal.BONE_FLAKE
-bone_flake		= Primal.BONE_POINT
+
+/primal recipes flaking
+
 ```
