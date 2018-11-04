@@ -25,7 +25,7 @@ mods.primal.<ToolName>.addRecipe(
 );
 ```
 
-Removing Recipes, currently this is done through the recipe name
+_Removing Recipes, currently this is done through the recipe name, it should be full form modid:recipe_name_
 
 ```
 
@@ -35,11 +35,14 @@ mods.primal.<ToolName>.removeRecipe(String recipe_name);
 
 ```
 
-**_Existing Recipe Names_**
+_Existing Recipe Names can be printed to the chat/console through an in-game command_
 
 ```
-recipe name     = output item
-------------------------------------------
 
-coming soon
+/primal recipes axe
+/primal recipes blade
+/primal recipes gallagher
+/primal recipes hoe
+/primal recipes shovel
+
 ```
