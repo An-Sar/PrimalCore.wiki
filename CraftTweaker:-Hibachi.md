@@ -1,3 +1,5 @@
+_Cook Time is the number of block updates that the recipe will take to complete, the actual game time will be influenced by the HIBACHI_TICK_RATE config value which in turn determines how many ticks between updates_
+
 _Non-Burning Recipes provide short-hand for skipping the burn output and chance values, these recipes always produce the successful output:_
 
 ```
