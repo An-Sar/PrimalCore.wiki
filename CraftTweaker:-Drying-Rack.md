@@ -1,3 +1,5 @@
+_Dry Time is the number of block updates that the recipe will take to complete, the actual game time will be influenced by the DRYING_RACK_TICK_RATE config value which in turn determines how many ticks between updates_
+
 _Rotting Recipes_
 
 ```
