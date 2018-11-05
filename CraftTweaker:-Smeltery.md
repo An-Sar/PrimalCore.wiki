@@ -2,6 +2,8 @@ _Smelter Recipes require at the very least one input item, fuel is assumed to be
 
 _The input and output items are passed as arrays and should be encased within [], only four input and two output entries will be uses, overrsized arrays should just ignore the extra items._
 
+_Cook Time is the number of block updates that the recipe will take to complete, the actual game time will be influenced by the SMELTER_TICK_RATE config value which in turn determines how many ticks between updates_
+
 ```
 mods.primal.Smelter.addRecipe(
     String recipe_name, 
