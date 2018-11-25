@@ -12,8 +12,9 @@
   * [Fish Traps](https://github.com/An-Sar/PrimalCore/wiki/Fish-Traps)
   * [Drying Racks](https://github.com/An-Sar/PrimalCore/wiki/Drying-Racks)
   * [Hibachi](https://github.com/An-Sar/PrimalCore/wiki/Hibachi)
-  * [Cauldron](https://github.com/An-Sar/PrimalCore/wiki/Cauldron)
+  * [Quern](https://github.com/An-Sar/PrimalCore/wiki/Quern)
   * [Sariras](https://github.com/An-Sar/PrimalCore/wiki/Sariras)
+  * [Cauldron](https://github.com/An-Sar/PrimalCore/wiki/Cauldron)
 * Additional Blocks/Items
   * [Thatch/Slats](https://github.com/An-Sar/PrimalCore/wiki/Thatch-and-Slats)
   * [Ladders](https://github.com/An-Sar/PrimalCore/wiki/Ladders)
