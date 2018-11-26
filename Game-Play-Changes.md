@@ -1,5 +1,7 @@
 _There is a wide array for configuration options available, the details described on this page merely reflect the default settings of the mod unless otherwise stated._
 
+![](https://i.imgur.com/qE73zXa.png)
+
 * Flint replaces vanilla wood and stone tools
 * Harvesting Wood
 * Breaking Blocks with an bare hand that you cannot harvest will cause a small amount of damage to the player
