@@ -2,6 +2,7 @@ _There is a wide array for configuration options available, the details describe
 
 ![](https://i.imgur.com/qE73zXa.png)
 
+* Torches will go out when exposed to the weather or broken, players can sneak-click to pickup the lit torch
 * Flint replaces vanilla wood and stone tools
 * Harvesting Wood
 * Breaking Blocks with an bare hand that you cannot harvest will cause a small amount of damage to the player
