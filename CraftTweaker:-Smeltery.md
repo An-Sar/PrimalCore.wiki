@@ -11,6 +11,8 @@ mods.primal.Smelter.addRecipe(
     IIngredient[] item_inputs, 
     IItemStack[] item_outputs
 );
+
+mods.primal.Smelter.addRecipe("unique_recipes_name", 20, [<minecraft:dirt>], [<ore:diamond>]);
 ```
 
 _Removing Recipes, currently this is done through the recipe name, it should be full form modid:recipe_name_
